@@ -43,7 +43,7 @@ if ( ! class_exists( 'JsmSrsc' ) ) {
 			add_action( 'admin_bar_menu', array( $this, 'add_admin_bar_menu' ), 5000, 1 );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
